@@ -33,7 +33,7 @@
     --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
 }
 
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
         --color-bg:           #0a111b;
         --color-surface:      #16202d;
@@ -49,16 +49,18 @@
     }
 }
 
-[data-theme="dark"] {
-    --color-bg:           #0a111b;
-    --color-surface:      #16202d;
-    --color-text:         #e4e9f0;
-    --color-text-muted:   #94a2b3;
-    --color-border:       #26323f;
-    --color-accent:          #9db8e0;
-    --color-accent-hover:    #b9cdea;
-    --color-highlight:       #e6dcc0;
-    --color-highlight-hover: #f2eee4;
-    --color-nav-bg:       #0f1827;
-    --color-nav-text:     #ebebeb;
+@media screen {
+    [data-theme="dark"] {
+        --color-bg:           #0a111b;
+        --color-surface:      #16202d;
+        --color-text:         #e4e9f0;
+        --color-text-muted:   #94a2b3;
+        --color-border:       #26323f;
+        --color-accent:          #9db8e0;
+        --color-accent-hover:    #b9cdea;
+        --color-highlight:       #e6dcc0;
+        --color-highlight-hover: #f2eee4;
+        --color-nav-bg:       #0f1827;
+        --color-nav-text:     #ebebeb;
+    }
 }
