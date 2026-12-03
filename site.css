@@ -44,13 +44,15 @@
    theme in force is shown. */
 .on-dark { display: none; }
 
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) .on-light { display: none; }
     :root:not([data-theme="light"]) .on-dark  { display: block; }
 }
 
-[data-theme="dark"] .on-light { display: none; }
-[data-theme="dark"] .on-dark  { display: block; }
+@media screen {
+    [data-theme="dark"] .on-light { display: none; }
+    [data-theme="dark"] .on-dark  { display: block; }
+}
 
 /* The convert, review, use path on the front page. */
 .pipeline {
@@ -93,11 +95,13 @@
     overflow: hidden;
 }
 
-[data-theme="dark"] .hero {
-    background: linear-gradient(180deg, #2a4670 0%, #1c3150 100%);
+@media screen {
+    [data-theme="dark"] .hero {
+        background: linear-gradient(180deg, #2a4670 0%, #1c3150 100%);
+    }
 }
 
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) .hero {
         background: linear-gradient(180deg, #2a4670 0%, #1c3150 100%);
     }
@@ -192,22 +196,24 @@
     color: #2f3337;
 }
 
-[data-theme="dark"] .hero-duckling {
-    background: linear-gradient(180deg, #7a5a12 0%, #54400d 100%);
+@media screen {
+    [data-theme="dark"] .hero-duckling {
+        background: linear-gradient(180deg, #7a5a12 0%, #54400d 100%);
+    }
+
+    [data-theme="dark"] .hero-duckling h1,
+    [data-theme="dark"] .hero-duckling .hero-subtitle,
+    [data-theme="dark"] .hero-duckling a:not(.hero-cta a) {
+        color: #f2eee4;
+    }
+
+    [data-theme="dark"] .hero-duckling .hero-lede,
+    [data-theme="dark"] .hero-duckling .hero-note {
+        color: #e6dcc0;
+    }
 }
 
-[data-theme="dark"] .hero-duckling h1,
-[data-theme="dark"] .hero-duckling .hero-subtitle,
-[data-theme="dark"] .hero-duckling a:not(.hero-cta a) {
-    color: #f2eee4;
-}
-
-[data-theme="dark"] .hero-duckling .hero-lede,
-[data-theme="dark"] .hero-duckling .hero-note {
-    color: #e6dcc0;
-}
-
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) .hero-duckling {
         background: linear-gradient(180deg, #7a5a12 0%, #54400d 100%);
     }
