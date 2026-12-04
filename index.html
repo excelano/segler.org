@@ -6,14 +6,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Segler — a DocLang viewer and editor</title>
-    <meta name="description" content="Segler is a free, open-source desktop viewer and editor for DocLang documents, the markup format models read and write. Open a document, read it as a reader would, correct what the converter misread, and save with nothing else changed. Pairs with Duckling, which converts to DocLang.">
+    <meta name="description" content="Segler is a free, open-source desktop viewer and editor for DocLang documents, the markup format models read and write. Open a document, read it as a reader would, check it against the page image the converter read, and correct what it misread, validated against the DocLang specification as you go. Pairs with Duckling, which converts to DocLang.">
     <link rel="canonical" href="https://segler.org/">
     <link rel="icon" href="/img/segler-icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Segler">
     <meta property="og:title" content="Segler — a DocLang viewer and editor">
-    <meta property="og:description" content="Segler is a free, open-source desktop viewer and editor for DocLang documents, the markup format models read and write. Open a document, read it as a reader would, correct what the converter misread, and save with nothing else changed. Pairs with Duckling, which converts to DocLang.">
+    <meta property="og:description" content="Segler is a free, open-source desktop viewer and editor for DocLang documents, the markup format models read and write. Open a document, read it as a reader would, check it against the page image the converter read, and correct what it misread, validated against the DocLang specification as you go. Pairs with Duckling, which converts to DocLang.">
     <meta property="og:url" content="https://segler.org/">
     <meta property="og:image" content="https://segler.org/img/segler-light.png">
     <link rel="stylesheet" href="/axe/default.css">
@@ -41,7 +41,7 @@
             <img class="hero-icon" src="/img/segler-icon.svg" alt="The Segler icon: a sailboat with a cream mainsail and jib on a blue roundel." width="96" height="96">
             <h1>Segler</h1>
             <p class="hero-subtitle">A viewer and editor for DocLang documents.</p>
-            <p class="hero-lede">Read what a model wrote beside the page it read, correct it where you read it, and save with nothing else changed. Free and open source for macOS, Windows and Linux.</p>
+            <p class="hero-lede">Read what a model wrote beside the page it read, and correct it where you read it, checked against the DocLang specification as you go. Free and open source for macOS, Windows and Linux.</p>
             <div class="hero-cta">
                 <a href="https://apps.apple.com/us/app/id6808761705" rel="noopener" target="_blank"><img src="/img/mac-app-store-badge.svg" alt="Download on the Mac App Store" width="150" height="50"></a>
                 <a href="https://apps.microsoft.com/detail/9P2C2QWHSDJL" rel="noopener" target="_blank"><img src="/img/microsoft-store-badge.svg" alt="Get it from Microsoft" width="150" height="50"></a>
@@ -80,7 +80,7 @@
             </a>
             <a href="#what-you-can-do">
                 <h3>Review and correct</h3>
-                <p>Segler opens the result, shows it beside the page it was read from, and saves your corrections without disturbing what you did not touch.</p>
+                <p>Segler opens the result, shows it beside the page it was read from, and lists what the specification says is wrong with it.</p>
             </a>
             <a href="/ecosystem/">
                 <h3>Use</h3>
@@ -96,7 +96,7 @@
 
         <p>When a <code>.dclx</code> archive carries the page images the model read, they open beside the document with the located boxes drawn over them, so a doubtful line can be checked against the scan. Segler validates the document against the DocLang specification as you work and lists what it finds, each finding a click from the element that carries it.</p>
 
-        <p>A save writes the file you opened with your edits applied and nothing else changed. Markup you did not touch comes back byte for byte, comments and whitespace included, and a document you did not change is not rewritten at all. That is the difference between an editor&rsquo;s model and a converter&rsquo;s, and it is why Segler is a library as well as an application: <code>segler-core</code> parses and serializes DocLang without losing any element, attribute or text run, and anyone can build on it.</p>
+        <p>Segler is a library as well as an application. <code>segler-core</code> parses and serializes DocLang without losing any element, attribute or text run, validates a document against the specification, and reads and writes the archive format, with nothing in it that draws a window. A pipeline that needs to correct DocLang in code can build on it and get the same results the window does.</p>
 
         <p>It does not convert. Producing DocLang from a PDF is a converter&rsquo;s job, which is what <a href="/duckling/">Duckling</a> and <a href="/ecosystem/#docling">Docling</a> are for. And it makes no network connection of any kind: no account, no telemetry, no analytics, nothing about you or your documents sent anywhere.</p>
 
