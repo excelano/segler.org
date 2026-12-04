@@ -46,7 +46,7 @@
     <section id="what">
         <h2>What it is</h2>
 
-        <p>DocLang is an XML format for documents of any type, designed for the way a language model reads: a constrained vocabulary of about a thousand tokens, so that a model can emit it token for token. One file carries the structure of a document, its text, the layout of every element on the page, and the order a reader is meant to take them in. It is not a converter and not an API. The project&rsquo;s own comparison is to JSON for data and HTML for the web.</p>
+        <p>DocLang is an XML format for documents of any type, designed for the way a language model reads: a constrained vocabulary of about a thousand tokens, so that a model can emit it token for token. One file holds the structure of a document, its text, the layout of every element on the page, and the order a reader is meant to take them in. It is not a converter and not an API. The project&rsquo;s own comparison is to JSON for data and HTML for the web.</p>
 
         <p>PDF and DOCX were built for print and for editing, and a model working from them has to guess what a human would see. DocLang records it. Tables are written in OTSL, a compact table language, element positions sit on a 512-point grid normalized against the page, and every semantic element splits into a head that describes it and a body that holds it.</p>
     </section>
@@ -62,7 +62,7 @@
 
         <p>DocLang is a project of the LF AI &amp; Data Foundation, developed under Joint Development Foundation Projects so that, in the project&rsquo;s words, no single vendor controls the roadmap. IBM, NVIDIA, Red Hat, ABBYY and HumanSignal founded the working group. The specification and a Python reference toolkit are in <a href="https://github.com/doclang-project/doclang" rel="noopener" target="_blank">doclang-project/doclang</a>, licensed Apache-2.0, and the project&rsquo;s home is <a href="https://doclang.ai" rel="noopener" target="_blank">doclang.ai</a>.</p>
 
-        <p>The specification is still at 0.x, and early minor versions have not promised compatibility with each other. A tool that reads DocLang should say which version it targets. Segler validates against the specification as published and treats it as the authority; where they disagree the bug is Segler&rsquo;s.</p>
+        <p>The specification is still at 0.x, and early minor versions have not promised compatibility with each other. A tool that reads DocLang should say which version it targets. Segler validates against the specification as published and treats it as the authority. Where they disagree the bug is Segler&rsquo;s.</p>
     </section>
 
     <section id="tools">
@@ -74,7 +74,7 @@
     <section id="why-edit">
         <h2>Why it needs an editor</h2>
 
-        <p>A format built for models is mostly written by them, and the documents that matter most, scanned contracts, old reports, forms, are the ones a model is likeliest to misread. When the corrected text goes on to feed a search index or a training set, a wrong cell is a wrong fact downstream. The cheapest place to catch it is beside the page it came from, which is the one thing Segler is for.</p>
+        <p>A format built for models is mostly written by them, and the documents that matter most, scanned contracts, old reports, forms, are the ones a model is likeliest to misread. When the corrected text goes on to feed a search index or a training set, a wrong cell is a wrong fact downstream. The cheapest place to catch it is beside the page it came from, which is what Segler is for.</p>
     </section>
 
     <footer>
